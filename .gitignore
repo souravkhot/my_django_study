@@ -1,0 +1,12 @@
+# Django
+db.sqlite3
+__pycache__/
+*.pyc
+
+# Environments
+venv/
+env/
+.env
+
+# macOS
+.DS_Store
